@@ -1,0 +1,1 @@
+"""RAG-Testprojekt mit GermanQuAD."""

@@ -1,0 +1,38 @@
+qid,split,doc_id,question,answer_text,answer_start,rank,top1_doc,top1_score,gold_title,top1_title
+test_00471,test,gq_1903,Wie heißt das U-Bahnsystem in Chicago?,Chicago El,372,11,gq_1638,0.5729523,Northwestern University,Mexiko-Stadt
+test_00658,test,gq_1357,Wann wurden erstmals Schafe als Haustiere gehalten?, im frühen Neolithikum,2564,11,gq_2486,0.67441213,Kleidung,Säugetiere
+test_01075,test,gq_1949,"Ab wann war es im Osmanischen Reich möglich, das Privateigentum zu besitzen?",1842,1347,11,gq_1941,0.63842106,Osmanisches Reich,Osmanisches Reich
+test_02127,test,gq_2657,Welches religiöses Fest wird am 8.Dezember gefeiert?,"''Mariä Empfängnis'', vollständig ''Hochfest der ohne Erbsünde empfangenen Jungfrau und Gottesmutter Maria''",806,11,gq_0117,0.6120106,Unbefleckte Empfängnis,Armenien
+test_01940,test,gq_2838,Warum kann Wasserstoff durch manche Feststoffe durch?,geringer Atomgröße,1337,11,gq_2844,0.65800923,Wasserstoff,Wasserstoff
+test_01753,test,gq_2829,Wofür steht KSZE?,Konferenz über Sicherheit und Zusammenarbeit in Europa,2608,12,gq_2833,0.59653115,Warschauer Pakt,Warschauer Pakt
+test_00613,test,gq_1148,Was ist der Vertrag von Tordesillas?,"Die iberischen Staaten, die sich 1494 im Vertrag von Tordesillas über die Aufteilung der Welt und damit auch des Kontinents geeinigt hatten",2198,13,gq_1411,0.542224,Indianer,Krimkrieg
+test_01632,test,gq_1977,Wie wird Papier von Pappe unterschieden?,vor allem anhand der flächenbezogenen Masse unterschieden,607,13,gq_1982,0.70097554,Papier,Papier
+test_00864,test,gq_2649,Wie werden Wasserzeichen erzeugt?,durch verschiedene Dichtegrade des Papieres,1208,14,gq_1970,0.6221486,US-Dollar,Papier
+test_01054,test,gq_1334,Wann hat der spanische Erbfolgekrieg stattgefunden?,1701–1714,2858,14,gq_2693,0.62592125,Katalanische Sprache,United States Army
+test_00900,test,gq_2999,Wann wurde das Römische Reich geteilt?,395 n. Chr,1154,15,gq_2233,0.58942384,Ägypten,Römische Republik
+test_01062,test,gq_1334,Wann ist der Diktator Franco gestorben?,1975,4330,15,gq_1694,0.56384325,Katalanische Sprache,Muammar al-Gaddafi
+test_00281,test,gq_2534,Zu welcher Literauturströmung gehört Novalis?,Romantik,631,15,gq_1529,0.56863344,Thüringen,Literatur
+test_01619,test,gq_0653,Was ist das BVerfG?,Bundesverfassungsgericht,3377,16,gq_2154,0.5783349,Europäische Zentralbank,Recht der Vereinigten Staaten
+test_00572,test,gq_0002,Wie viele US-Amerikaner leben im Ausland?,sieben Millionen,336,16,gq_1194,0.6198958,51. Bundesstaat,Iran
+test_01152,test,gq_2125,Wann sind Waldenser entstanden?,im 12. Jahrhundert,805,16,gq_0555,0.5670792,Protestantismus,Elsass
+test_01787,test,gq_2566,Welcher US-Staat ist der einzige bei dem der Richter Die Todesstrafe trotz anderem Urteil der Jury aussprechen kann?,Alabama,728,16,gq_2593,0.72886944,Todesstrafe in den Vereinigten Staaten,Todesstrafe in den Vereinigten Staaten
+test_01416,test,gq_2022,Wer war 1939 Außenminister der USA?,Cordell Hull,1301,17,gq_1276,0.6155995,Pazifikkrieg,John Kerry
+test_00250,test,gq_2793,Wann war der Burenkrieg in Südafrika?,1899 bis 1902,2134,17,gq_1718,0.5738046,Victoria Vereinigtes Königreich,Namibia
+test_00915,test,gq_0552,Was ist der Meeck Lake Accord?,Verfassungsreform,2190,18,gq_2829,0.536713,Elisabeth II.,Warschauer Pakt
+test_01020,test,gq_2489,In welcher Region lebt das Schnabeltier?,Ostküste Australiens,791,18,gq_2818,0.5555377,Säugetiere,Vögel
+test_00198,test,gq_0820,Wo würde das frühere Baktrien heutzutage liegen?,Baktrien,160,19,gq_0232,0.5328642,Geschichte Indiens,Bakterien
+test_00763,test,gq_0969,Mit welcher japanischen Stadt hat Hannover eine Städtepartnerschaft?,Hiroshima,2827,21,gq_0984,0.58411974,Hannover,Hannover
+test_01077,test,gq_1949,Wann wurde das Sueskanal fertiggebaut?,1869,5190,22,gq_1920,0.5720327,Osmanisches Reich,Oklahoma City
+test_00725,test,gq_3000,Was ist die Sueskrise?,"Die Verstaatlichung der Sueskanal-Gesellschaft 1956 führte zum militärischen Eingreifen Israels, Großbritanniens und Frankreichs.",591,23,gq_0533,0.5635305,Ägypten,Dwight D. Eisenhower
+test_02163,test,gq_2785,Was ist Chymus?,Speisebrei,1590,25,gq_1477,0.5405583,Verdauung,Leiterplatte
+test_00619,test,gq_1148,Wann war die Schlacht von Mauvilla?,1540,3964,25,gq_2693,0.54933006,Indianer,United States Army
+test_01503,test,gq_1323,Wer war im Jahr 600 Papst?,Gregor der Große,307,27,gq_2019,0.5793332,Karneval Fastnacht und Fasching,Paul VI.
+test_00297,test,gq_2534,Welches Nachschlagewerk gibt das Bibliographische Institut heraus?,Meyers Konversations-Lexikon,2967,28,gq_2536,0.56522745,Thüringen,Thüringen
+test_01072,test,gq_1931,Wann hat das Militär in Putschen die politische Macht übernommen?,"1971, 1980 und 1997",3241,29,gq_2103,0.5662917,Osmanisches Reich,Portugal
+test_00634,test,gq_2213,"Welches Prinzip führte Montesquieu in ""Vom Geist der Gesetze"" ein?",Gewaltenteilung,1978,40,gq_0171,0.71415925,Russische Sozialistische Föderative Sowjetrepublik,Aufklärung
+test_00283,test,gq_2534,Wo wurde die Sozialdemokratische Arbeiterpartei gegründet?,Eisenach,5780,53,gq_1457,0.58728623,Thüringen,Labour Party
+test_01650,test,gq_2777,Was für ein Gericht ist die Fideuà?,Die Nudelvariante der ''Paella'' (mit Fisch und Meeresfrüchten),1122,59,gq_0914,0.5230465,Valencia,Griechenland
+test_01784,test,gq_1539,"Welche Völker haben versucht, England zu erobern?","Römer, Sachsen, Normannen ",657,75,gq_0349,0.57120645,London,Britisches Weltreich
+test_00729,test,gq_3000,Wann war der Sechstagekrieg?,im Juni 1967,1339,93,gq_2370,0.5961061,Ägypten,Siebenjähriger Krieg
+test_00286,test,gq_2534,Aus welchen Gruppierungen entstand die SPD?,"die Sozialdemokratische Arbeiterpartei, die 1875 mit dem Allgemeinen Deutschen Arbeiterverein in Gotha zur SPD fusionierte",5789,127,gq_1494,0.566587,Thüringen,Liberal Party of Australia
+test_00841,test,gq_1022,Welcher Klan verlor den Gempei-Krieg?,Klan der Taira,4058,143,gq_0346,0.57113916,Heian-Zeit,Britische Ostindien-Kompanie
