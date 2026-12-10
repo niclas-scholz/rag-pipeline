@@ -4,6 +4,25 @@
 ![uv](https://img.shields.io/badge/managed%20with-uv-DE5FE9)
 ![Recall@5](https://img.shields.io/badge/Recall%405-0.969-2ea44f)
 
+## TL;DR (English)
+
+A small, fully local German RAG baseline on [GermanQuAD](https://huggingface.co/datasets/deepset/germanquad):
+3,014 Wikipedia contexts and 2,204 test questions. Harrier-0.6B embeddings with NumPy cosine
+retrieval; answers come from Qwen3.5-9B via LM Studio Bionic. No chunking, no vector database,
+no reranker — each context fits the 32k embedding window.
+
+**Retrieval:** Recall@5 **0.969**, MRR **0.889**. Answer generation is wired and smoke-tested,
+not yet evaluated at scale.
+
+```bash
+uv sync
+uv run python -m rag_test.prepare
+uv run python -m rag_test.evaluate
+uv run python -m rag_test.answer "In welcher deutschen Stadt wird der seillose Aufzug getestet?"
+```
+
+Requires `uv`, an NVIDIA GPU with ~12 GB VRAM, and Bionic with the model.
+
 > Kleine, vollständig lokale deutsche RAG-Pipeline: 3.014 Wikipedia-Kontexte, 2.204 Testfragen,
 > gemessen statt geschätzt.
 
