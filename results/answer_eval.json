@@ -1,0 +1,33 @@
+{
+  "created_at": "2026-12-14T20:41:31.831431+00:00",
+  "split": "test",
+  "seed": 0,
+  "questions": 50,
+  "top_k": 3,
+  "candidate_pool": 50,
+  "model": "qwen3.5-9b-the-defiant-fable-uncensored-heretic-neo-imatrix-max-mtp",
+  "temperature": 0.0,
+  "generation": {
+    "token_f1": 0.62496,
+    "exact_match": 0.32,
+    "contains_gold": 0.52,
+    "citation_hit_rate": 0.9,
+    "no_citation_rate": 0.1,
+    "grounded_rate": 0.9,
+    "validation_fallbacks": 4,
+    "repair_retries": 7,
+    "retrieval_hit_rate": 0.98,
+    "retrieved_questions": 49,
+    "false_abstentions": 4,
+    "false_abstention_rate": 0.08163265306122448,
+    "latency_s_mean": 3.24306,
+    "latency_s_p95": 7.857899999999995
+  },
+  "abstention": {
+    "questions": 50,
+    "questions_skipped": 0,
+    "abstain_rate": 0.9,
+    "grounded_rate": 0.1,
+    "latency_s_mean": 1.6474199999999997
+  }
+}

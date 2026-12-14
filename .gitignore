@@ -12,5 +12,8 @@ wheels/
 # Generated retrieval index
 data/processed/
 
+# Temp files from interrupted evaluation runs
+results/*.tmp
+
 #Plan
 PLAN.md
